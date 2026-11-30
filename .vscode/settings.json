@@ -1,0 +1,6 @@
+{
+    "files.readonlyInclude": {
+        "LICENSE.md": true
+    },
+    "explorer.compactFolders": true
+}

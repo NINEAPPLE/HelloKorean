@@ -1,0 +1,16 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "xyz.nineapple.hellokorean.mixin",
+    "compatibilityLevel": "JAVA_8",
+    "client": [
+        "GuiScreenMixin",
+        "MinecraftMixin",
+        "RealmsButtonCompatMixin",
+        "ScreenGradientInvoker",
+        "TextFieldWidgetMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

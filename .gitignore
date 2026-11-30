@@ -1,0 +1,8 @@
+.DS_Store
+build
+run
+bin
+build
+.gradle
+*.jar
+todo.md

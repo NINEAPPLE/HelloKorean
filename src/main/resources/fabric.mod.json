@@ -1,0 +1,24 @@
+{
+    "schemaVersion": 1,
+    "id": "hellokorean",
+    "version": "${version}",
+    "name": "Hello Korean",
+    "description": "Korean IME mode for Minecraft Java Edition 1.8.9",
+    "authors": [
+        "Napple7724"
+    ],
+    "license": "All-Rights-Reserved",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "xyz.nineapple.hellokorean.HelloKoreanMod"
+        ]
+    },
+    "mixins": [
+        "hellokorean.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": "1.8.9"
+    }
+}
