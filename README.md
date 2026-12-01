@@ -10,4 +10,5 @@ Pls read [License File(LGPL 3.0)](COPYING.LESSER), This is my first open source 
 
 - **Dev** : [Napple7724](https://napple7724.nineapple.xyz)
 - **Ver** : 1.0.0-alpha.1
+- **Minecraft** : Fabric 1.8.9
 <!-- 버전 수정 시 version.json도 같이 수정하기 -->
